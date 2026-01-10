@@ -1,4 +1,4 @@
-from django.urls import path
+from django.urls import path, include
 from . import views
 
 urlpatterns = [
@@ -8,4 +8,6 @@ urlpatterns = [
     path('remove-from-cart/<int:item_id>/', views.remove_from_cart, name='remove_from_cart'),
     path('update-cart-quantity/<int:item_id>/', views.update_cart_quantity, name='update_cart_quantity'),
     path('cart/', views.cart_detail, name='cart_detail'),
+    # API
+    path('api/v1/', include('store.api_urls')),  # Версия API
 ]

@@ -1,2 +1,3 @@
 Django==4.2.7
 Pillow==10.0.1  # для работы с изображениями
+djangorestframework==3.16.1
